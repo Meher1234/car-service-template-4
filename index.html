@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Traders Houston — Expert Auto & Collision Repair</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* ── COLOR TOKENS ── */
+:root{
+  --navy:     #0B1A3B;
+  --navy2:    #0E2048;
+  --navy3:    #122560;
+  --navy4:    #1a2f70;
+  --navy-lt:  #1E3A8A;
+  --orange:   #F97316;
+  --orange-lt:#FB923C;
+  --orange-dk:#EA580C;
+  --orange-pale:rgba(249,115,22,0.08);
+  --white:    #ffffff;
+  --off:      #F8F9FC;
+  --cream:    #EEF1F8;
+  --text:     #0B1A3B;
+  --mid:      #4B5563;
+  --light:    #9CA3AF;
+  --bd:       rgba(255,255,255,0.09);
+  --bdl:      #DDE3EF;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--navy);color:var(--white);overflow-x:hidden;}
+
+/* ── REVEAL ── */
+.rev{opacity:0;transform:translateY(40px);transition:opacity .75s cubic-bezier(.16,1,.3,1),transform .75s cubic-bezier(.16,1,.3,1);}
+.rev.l{transform:translateX(-48px);}
+.rev.r{transform:translateX(48px);}
+.rev.sc{transform:scale(.92);}
+.rev.vis{opacity:1;transform:none;}
+
+/* ── KEYFRAMES ── */
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes floatB{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes spinRing{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.1);opacity:.75}}
+@keyframes ripple{0%{transform:scale(1);opacity:.5}100%{transform:scale(2.6);opacity:0}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+@keyframes slideL{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:translateX(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── TOPBAR ── */
+.topbar{background:var(--orange);padding:8px 64px;display:flex;justify-content:space-between;align-items:center;}
+.tb-l{font-size:12px;font-weight:600;color:#fff;display:flex;gap:20px;align-items:center;}
+.tb-l span{display:flex;align-items:center;gap:5px;opacity:.9;}
+.tb-r{display:flex;align-items:center;gap:16px;}
+.tb-phone{font-size:13px;font-weight:800;color:#fff;display:flex;align-items:center;gap:6px;}
+.tb-social{display:flex;gap:7px;}
+.tb-social a{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;text-decoration:none;transition:all .2s;}
+.tb-social a:hover{background:rgba(255,255,255,.4);}
+
+/* ── NAV ── */
+nav{background:var(--navy);padding:0 64px;display:flex;align-items:center;justify-content:space-between;height:72px;border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:999;box-shadow:0 4px 24px rgba(0,0,0,.25);}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.nav-logo-mark{width:42px;height:42px;background:var(--orange);border-radius:8px;display:flex;align-items:center;justify-content:center;position:relative;animation:pulse 3s ease-in-out infinite;}
+.nav-logo-mark svg{width:22px;height:22px;}
+.nav-logo-name{font-family:'DM Sans',sans-serif;font-size:17px;font-weight:800;color:var(--white);letter-spacing:.01em;}
+.nav-logo-sub{font-size:9px;font-weight:600;color:var(--orange);letter-spacing:.18em;text-transform:uppercase;margin-top:1px;}
+.nav-links{display:flex;gap:2px;}
+.nav-links a{font-size:13px;font-weight:500;color:rgba(255,255,255,.5);text-decoration:none;padding:8px 16px;border-radius:6px;transition:all .2s;}
+.nav-links a:hover,.nav-links a.active{color:var(--white);background:rgba(255,255,255,.07);}
+.nav-links a.active{color:var(--orange);}
+.nav-cta{background:var(--orange);color:#fff;padding:11px 26px;font-size:13px;font-weight:800;text-decoration:none;border-radius:6px;transition:all .25s;display:flex;align-items:center;gap:8px;box-shadow:0 4px 20px rgba(249,115,22,.3);}
+.nav-cta:hover{background:var(--orange-lt);transform:translateY(-2px);box-shadow:0 8px 28px rgba(249,115,22,.45);}
+
+/* ── HERO ── */
+.hero{display:grid;grid-template-columns:1fr 460px;min-height:90vh;background:var(--navy);position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;}
+.hero-bg-img{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(30,58,138,.4) 0%,transparent 70%),linear-gradient(135deg,var(--navy) 0%,#081530 100%);}
+.hero-grid-lines{position:absolute;inset:0;background-image:linear-gradient(rgba(249,115,22,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(249,115,22,.025) 1px,transparent 1px);background-size:70px 70px;}
+.hero-accent-line{position:absolute;top:0;left:63px;width:1px;height:55%;background:linear-gradient(to bottom,transparent,var(--orange),transparent);opacity:.35;}
+/* Orange glow blob */
+.hero-glow{position:absolute;right:-100px;top:50%;transform:translateY(-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(249,115,22,.08) 0%,transparent 70%);pointer-events:none;}
+
+.hero-left{padding:80px 64px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;z-index:2;}
+.hero-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:22px;animation:slideL .7s ease both;}
+.hero-eyebrow-line{width:32px;height:1.5px;background:var(--orange);}
+.hero-eyebrow span{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);}
+.hero-h1{font-family:'Instrument Serif',serif;font-size:clamp(50px,6vw,80px);line-height:1.02;color:var(--white);margin-bottom:8px;letter-spacing:-.02em;animation:slideL .7s .08s ease both;}
+.hero-h1 em{color:var(--orange);font-style:italic;}
+.hero-h1-ghost{font-family:'DM Sans',sans-serif;font-size:clamp(48px,6vw,78px);font-weight:800;line-height:1.02;color:rgba(255,255,255,.06);letter-spacing:-.02em;margin-bottom:26px;animation:slideL .7s .12s ease both;}
+.hero-sub{font-size:15px;color:rgba(255,255,255,.5);line-height:1.75;max-width:480px;margin-bottom:38px;animation:slideL .7s .16s ease both;}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px;animation:slideL .7s .2s ease both;}
+.btn-orange{background:var(--orange);color:#fff;padding:14px 30px;font-size:13px;font-weight:800;text-decoration:none;border-radius:6px;transition:all .25s;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 22px rgba(249,115,22,.3);}
+.btn-orange:hover{background:var(--orange-lt);transform:translateY(-3px);box-shadow:0 10px 34px rgba(249,115,22,.45);}
+.btn-ghost-w{border:1.5px solid rgba(255,255,255,.2);color:rgba(255,255,255,.7);padding:13px 28px;font-size:13px;font-weight:600;text-decoration:none;border-radius:6px;transition:all .25s;display:inline-flex;align-items:center;gap:8px;}
+.btn-ghost-w:hover{border-color:var(--orange);color:var(--orange);}
+/* Trust pills */
+.hero-pills{display:flex;gap:8px;flex-wrap:wrap;animation:slideL .7s .24s ease both;}
+.pill{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);padding:7px 14px;border-radius:30px;font-size:12px;font-weight:600;color:rgba(255,255,255,.7);}
+.pill-dot{width:6px;height:6px;background:var(--orange);border-radius:50%;flex-shrink:0;animation:blink 2s ease-in-out infinite;}
+
+/* Hero right — estimator */
+.hero-right{background:var(--navy2);border-left:1px solid var(--bd);padding:52px 44px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2;}
+.hero-right::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:linear-gradient(to bottom,transparent,var(--orange),transparent);}
+.est-label{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:6px;}
+.est-title{font-family:'Instrument Serif',serif;font-size:30px;color:var(--white);margin-bottom:6px;line-height:1.2;}
+.est-sub{font-size:13px;color:rgba(255,255,255,.4);margin-bottom:26px;line-height:1.55;}
+.est-form{display:flex;flex-direction:column;gap:11px;}
+.est-in{background:rgba(255,255,255,.05);border:1px solid var(--bd);color:var(--white);padding:13px 16px;font-family:'DM Sans',sans-serif;font-size:14px;outline:none;transition:border-color .2s;border-radius:6px;}
+.est-in:focus{border-color:var(--orange);background:rgba(255,255,255,.08);}
+.est-in::placeholder{color:rgba(255,255,255,.25);}
+.est-row{display:grid;grid-template-columns:1fr 1fr;gap:11px;}
+.est-btn{background:var(--orange);color:#fff;border:none;padding:15px;font-size:14px;font-weight:800;font-family:'DM Sans',sans-serif;cursor:pointer;border-radius:6px;transition:all .25s;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 4px 20px rgba(249,115,22,.3);}
+.est-btn:hover{background:var(--orange-lt);transform:translateY(-2px);}
+.est-note{font-size:11px;color:rgba(255,255,255,.22);text-align:center;margin-top:4px;}
+
+/* ── TRUST BAR ── */
+.trust-bar{background:var(--orange);display:grid;grid-template-columns:repeat(4,1fr);}
+.tbi{padding:18px 22px;border-right:1px solid rgba(255,255,255,.2);display:flex;align-items:center;gap:12px;}
+.tbi:last-child{border-right:none;}
+.tbi-icon{width:36px;height:36px;background:rgba(255,255,255,.15);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.tbi-icon svg{width:17px;height:17px;}
+.tbi-title{font-size:12px;font-weight:800;color:#fff;}
+.tbi-sub{font-size:10px;color:rgba(255,255,255,.7);margin-top:1px;}
+
+/* ── SECTIONS ── */
+.sec{padding:100px 64px;}
+.sk{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:10px;display:flex;align-items:center;gap:10px;}
+.sk::before{content:'';display:block;width:22px;height:1.5px;background:var(--orange);}
+.sh{font-family:'Instrument Serif',serif;font-size:clamp(34px,3.6vw,50px);line-height:1.08;letter-spacing:-.02em;margin-bottom:18px;}
+.sh em{color:var(--orange);font-style:italic;}
+.sh.dk{color:var(--text);}
+.sb{font-size:15px;line-height:1.78;color:rgba(255,255,255,.5);}
+.sb.dk{color:var(--mid);}
+
+/* ── ABOUT ── */
+.about-sec{background:var(--off);color:var(--text);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.about-collage{position:relative;height:520px;}
+.col-main{position:absolute;left:0;top:0;width:72%;height:76%;border-radius:12px;background:var(--navy2);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.col-main-lbl{font-size:11px;color:rgba(255,255,255,.15);text-align:center;letter-spacing:.12em;text-transform:uppercase;border:1px dashed rgba(255,255,255,.1);padding:14px 20px;border-radius:8px;}
+.col-sec{position:absolute;right:0;bottom:0;width:46%;height:50%;border-radius:12px;background:var(--navy3);overflow:hidden;display:flex;align-items:center;justify-content:center;border:4px solid var(--off);}
+.col-sec-lbl{font-size:10px;color:rgba(255,255,255,.12);text-align:center;letter-spacing:.1em;text-transform:uppercase;}
+.col-badge{position:absolute;right:0;top:12%;width:46%;height:34%;background:var(--orange);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:floatB 4s ease-in-out infinite;box-shadow:0 16px 48px rgba(249,115,22,.35);}
+.cb-num{font-family:'Instrument Serif',serif;font-size:60px;color:#fff;line-height:1;}
+.cb-label{font-size:11px;font-weight:700;color:rgba(255,255,255,.8);letter-spacing:.1em;text-transform:uppercase;text-align:center;}
+.about-feats{display:flex;flex-direction:column;gap:0;margin:28px 0 32px;}
+.afi{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--bdl);}
+.afi:first-child{border-top:1px solid var(--bdl);}
+.afi-n{font-family:'Instrument Serif',serif;font-size:26px;color:var(--bdl);min-width:34px;flex-shrink:0;line-height:1.1;}
+.afi-title{font-size:14px;font-weight:700;color:var(--text);margin-bottom:4px;}
+.afi-desc{font-size:13px;color:var(--mid);line-height:1.6;}
+
+/* ── CAR CENTERPIECE ── */
+.car-sec{background:var(--navy2);padding:80px 64px;position:relative;overflow:hidden;}
+.car-sec::before{content:'CAR TRADERS';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:'Instrument Serif',serif;font-size:160px;color:rgba(255,255,255,.018);white-space:nowrap;pointer-events:none;letter-spacing:.08em;}
+.car-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:40px;align-items:center;}
+.car-stats-l,.car-stats-r{display:flex;flex-direction:column;gap:16px;}
+.car-stat{padding:20px 24px;background:rgba(255,255,255,.04);border:1px solid var(--bd);border-radius:10px;transition:all .3s;}
+.car-stat:hover{background:rgba(249,115,22,.06);border-color:rgba(249,115,22,.25);}
+.csn{font-family:'Instrument Serif',serif;font-size:40px;color:var(--orange);line-height:1;margin-bottom:4px;}
+.csl{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.38);}
+.car-stats-r .car-stat{text-align:right;}
+.car-center{animation:float 6s ease-in-out infinite;padding:0 16px;}
+
+/* ── SERVICES — SPLIT LAYOUT ── */
+.services-sec{background:var(--navy);padding:0;}
+.services-wrap{display:grid;grid-template-columns:1fr 1fr;min-height:700px;}
+/* Left — sticky image panel */
+.svc-img-panel{position:sticky;top:72px;height:calc(100vh - 72px);background:var(--navy3);display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.svc-img-panel-bg{position:absolute;inset:0;background:linear-gradient(135deg,var(--navy2) 0%,var(--navy3) 100%);}
+.svc-img-panel::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,rgba(11,26,59,.8));}
+/* Active service image display */
+.svc-panel-content{position:relative;z-index:2;text-align:center;padding:40px;}
+.svc-panel-num{font-family:'Instrument Serif',serif;font-size:120px;color:rgba(255,255,255,.04);line-height:1;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;}
+.svc-panel-icon{width:96px;height:96px;border:1.5px solid rgba(249,115,22,.3);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;background:rgba(249,115,22,.06);transition:all .4s;}
+.svc-panel-icon svg{width:44px;height:44px;}
+.svc-panel-title{font-family:'Instrument Serif',serif;font-size:32px;color:var(--white);margin-bottom:12px;}
+.svc-panel-title em{color:var(--orange);font-style:italic;}
+.svc-panel-desc{font-size:14px;color:rgba(255,255,255,.45);line-height:1.7;max-width:340px;margin:0 auto;}
+/* Right — service list */
+.svc-list-panel{padding:80px 60px;}
+.svc-list-header{margin-bottom:48px;}
+.svc-items{display:flex;flex-direction:column;gap:0;}
+.svc-item{display:flex;align-items:center;gap:24px;padding:28px 0;border-top:1px solid var(--bd);cursor:pointer;position:relative;transition:all .3s;}
+.svc-item:last-child{border-bottom:1px solid var(--bd);}
+.svc-item::after{content:'';position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--orange);transition:width .5s ease;}
+.svc-item:hover::after,.svc-item.active::after{width:100%;}
+.svc-item-num{font-family:'Instrument Serif',serif;font-size:42px;color:rgba(255,255,255,.07);min-width:60px;line-height:1;flex-shrink:0;transition:color .3s;}
+.svc-item:hover .svc-item-num,.svc-item.active .svc-item-num{color:rgba(249,115,22,.15);}
+.svc-item-icon{width:48px;height:48px;border:1px solid var(--bd);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .3s;}
+.svc-item:hover .svc-item-icon,.svc-item.active .svc-item-icon{background:var(--orange);border-color:var(--orange);}
+.svc-item:hover .svc-item-icon svg,.svc-item.active .svc-item-icon svg{stroke:#fff;}
+.svc-item-icon svg{width:22px;height:22px;transition:all .3s;}
+.svc-item-body{flex:1;}
+.svc-item-title{font-family:'Instrument Serif',serif;font-size:26px;color:rgba(255,255,255,.65);transition:color .3s;letter-spacing:-.01em;}
+.svc-item:hover .svc-item-title,.svc-item.active .svc-item-title{color:var(--white);}
+.svc-item-desc{font-size:13px;color:rgba(255,255,255,.32);line-height:1.6;margin-top:5px;max-height:0;overflow:hidden;transition:max-height .4s ease,color .3s;}
+.svc-item:hover .svc-item-desc,.svc-item.active .svc-item-desc{max-height:80px;color:rgba(255,255,255,.5);}
+.svc-arrow{width:40px;height:40px;border:1px solid var(--bd);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .3s;}
+.svc-item:hover .svc-arrow,.svc-item.active .svc-arrow{background:var(--orange);border-color:var(--orange);}
+.svc-item:hover .svc-arrow svg,.svc-item.active .svc-arrow svg{stroke:#fff;}
+.svc-arrow svg{width:15px;height:15px;transition:all .3s;}
+
+/* ── MARQUEE ── */
+.marquee-strip{background:var(--orange);padding:16px 0;overflow:hidden;}
+.mq-track{display:flex;animation:marquee 22s linear infinite;white-space:nowrap;}
+.mq-inner{display:flex;}
+.mq-item{font-family:'Instrument Serif',serif;font-size:18px;color:#fff;padding:0 32px;display:flex;align-items:center;gap:18px;letter-spacing:.02em;}
+.mq-dot{width:5px;height:5px;background:rgba(255,255,255,.4);border-radius:50%;}
+
+/* ── PROCESS ── */
+.process-sec{background:var(--off);}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--bdl);margin-top:52px;}
+.pc{background:var(--off);padding:44px 30px;position:relative;overflow:hidden;transition:background .3s;}
+.pc:hover{background:var(--cream);}
+.pc::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--orange);transform:scaleX(0);transition:transform .4s ease;transform-origin:left;}
+.pc:hover::after{transform:scaleX(1);}
+.pc-num-bg{font-family:'Instrument Serif',serif;font-size:68px;color:rgba(0,0,0,.04);line-height:1;position:absolute;top:10px;right:18px;}
+.pc-step{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:14px;}
+.pc-icon{width:54px;height:54px;border:1.5px solid var(--bdl);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;transition:all .3s;}
+.pc:hover .pc-icon{background:var(--orange);border-color:var(--orange);}
+.pc:hover .pc-icon svg{stroke:#fff;}
+.pc-icon svg{width:24px;height:24px;transition:all .3s;}
+.pc-title{font-size:16px;font-weight:700;color:var(--text);margin-bottom:10px;}
+.pc-desc{font-size:13px;color:var(--mid);line-height:1.65;}
+
+/* ── TEAM SECTION ── */
+.team-sec{background:var(--navy2);}
+.team-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:52px;}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.team-card{position:relative;overflow:hidden;border-radius:12px;cursor:pointer;background:var(--navy3);}
+.team-card-img{aspect-ratio:3/4;background:linear-gradient(160deg,var(--navy3),var(--navy4));display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;transition:transform .5s ease;}
+.team-card:hover .team-card-img{transform:scale(1.05);}
+/* Photo placeholder */
+.team-img-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;}
+.team-img-placeholder svg{width:80px;height:80px;opacity:.12;}
+.team-img-placeholder-lbl{font-size:10px;color:rgba(255,255,255,.1);letter-spacing:.12em;text-transform:uppercase;text-align:center;border:1px dashed rgba(255,255,255,.08);padding:10px 14px;border-radius:6px;}
+/* Orange overlay on hover */
+.team-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(249,115,22,.85) 0%,rgba(249,115,22,0) 50%);opacity:0;transition:opacity .35s;}
+.team-card:hover .team-card-overlay{opacity:1;}
+/* Info */
+.team-card-info{padding:18px 20px;background:var(--navy3);position:relative;transition:background .3s;}
+.team-card:hover .team-card-info{background:var(--navy4);}
+.team-card-role{font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--orange);margin-bottom:5px;}
+.team-card-name{font-family:'Instrument Serif',serif;font-size:18px;color:var(--white);}
+.team-card-spec{font-size:12px;color:rgba(255,255,255,.4);margin-top:3px;}
+/* Social icons on hover */
+.team-card-social{position:absolute;bottom:18px;right:18px;display:flex;gap:7px;opacity:0;transform:translateY(6px);transition:all .3s;}
+.team-card:hover .team-card-social{opacity:1;transform:translateY(0);}
+.tcs-icon{width:28px;height:28px;background:rgba(255,255,255,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;}
+
+/* Featured team member */
+.team-card.featured .team-card-img{border:2px solid var(--orange);}
+.team-card.featured .team-card-role{color:var(--orange-lt);}
+
+/* ── GALLERY ── */
+.gallery-sec{background:var(--navy);}
+.gallery-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:36px;}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto;gap:3px;}
+.gi{position:relative;overflow:hidden;cursor:pointer;background:var(--navy3);border-radius:2px;}
+.gi.tall{grid-row:span 2;}
+.gi-bg{position:absolute;inset:0;background:linear-gradient(135deg,#0d1b3e,#162050);}
+.gi-icon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:.05;}
+.gi-icon svg{width:80px;height:80px;}
+.gi-inner{width:100%;aspect-ratio:1;transition:transform .5s ease;}
+.gi.tall .gi-inner{aspect-ratio:.55;}
+.gi:hover .gi-inner{transform:scale(1.06);}
+.gi-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(11,26,59,0),rgba(11,26,59,0));transition:background .3s;}
+.gi:hover .gi-overlay{background:linear-gradient(to top,rgba(11,26,59,.8),rgba(11,26,59,.1));}
+.gi-label{position:absolute;bottom:20px;left:20px;right:20px;opacity:0;transform:translateY(12px);transition:all .35s;}
+.gi:hover .gi-label{opacity:1;transform:translateY(0);}
+.gi-cat{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:5px;}
+.gi-title{font-family:'Instrument Serif',serif;font-size:20px;color:var(--white);}
+.gi-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:10px;color:rgba(255,255,255,.08);letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:24px;}
+
+/* ── TESTIMONIALS ── */
+.testi-sec{background:var(--navy2);}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--bd);margin-top:52px;}
+.tc{background:var(--navy2);padding:44px 36px;position:relative;overflow:hidden;transition:background .3s;}
+.tc:hover{background:var(--navy3);}
+.tc.feat{background:var(--orange);}
+.tq-char{font-family:'Instrument Serif',serif;font-size:72px;color:rgba(255,255,255,.06);line-height:1;margin-bottom:8px;}
+.tc.feat .tq-char{color:rgba(255,255,255,.12);}
+.t-stars{display:flex;gap:3px;margin-bottom:16px;}
+.t-stars span{color:var(--orange);font-size:15px;}
+.tc.feat .t-stars span{color:#fff;}
+.t-text{font-family:'Instrument Serif',serif;font-size:17px;color:rgba(255,255,255,.72);line-height:1.7;font-style:italic;margin-bottom:26px;}
+.tc.feat .t-text{color:rgba(255,255,255,.92);}
+.t-rule{width:26px;height:1.5px;background:var(--orange);margin-bottom:14px;}
+.tc.feat .t-rule{background:rgba(255,255,255,.4);}
+.t-name{font-size:14px;font-weight:700;color:var(--white);}
+.t-vehicle{font-size:12px;color:rgba(255,255,255,.38);margin-top:2px;}
+.tc.feat .t-vehicle{color:rgba(255,255,255,.6);}
+
+/* ── CTA BANNER ── */
+.cta-sec{background:var(--navy);padding:100px 64px;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.cta-sec::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(249,115,22,.012) 0px,rgba(249,115,22,.012) 1px,transparent 1px,transparent 40px);}
+.cta-deco{position:absolute;right:-120px;top:-120px;width:500px;height:500px;border:70px solid rgba(249,115,22,.04);border-radius:50%;}
+.cta-deco2{position:absolute;right:-170px;top:-170px;width:660px;height:660px;border:35px solid rgba(249,115,22,.02);border-radius:50%;}
+.cta-text{position:relative;z-index:1;}
+.cta-visual{position:relative;z-index:1;display:flex;flex-direction:column;gap:16px;}
+.cta-card{background:var(--navy2);border:1px solid var(--bd);padding:28px;border-radius:10px;transition:all .3s;animation:floatB 4s ease-in-out infinite;}
+.cta-card:nth-child(2){animation-delay:1.3s;}
+.cta-card:hover{border-color:rgba(249,115,22,.3);}
+.cca-top{display:flex;align-items:center;gap:14px;margin-bottom:12px;}
+.cca-icon{width:40px;height:40px;background:var(--orange-pale);border:1px solid rgba(249,115,22,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.cca-icon svg{width:18px;height:18px;}
+.cca-title{font-size:15px;font-weight:700;color:var(--white);}
+.cca-desc{font-size:13px;color:rgba(255,255,255,.38);line-height:1.6;}
+
+/* ── CONTACT ── */
+.contact-sec{background:var(--off);}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start;}
+.cdi{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--bdl);}
+.cdi:first-child{border-top:1px solid var(--bdl);}
+.cdi-icon{width:44px;height:44px;background:var(--cream);border:1px solid var(--bdl);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.cdi-icon svg{width:19px;height:19px;}
+.cdi-lbl{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--light);margin-bottom:4px;}
+.cdi-val{font-size:14px;font-weight:700;color:var(--text);}
+.cf-card{background:var(--navy);padding:44px;border-radius:12px;}
+.cf-title{font-family:'Instrument Serif',serif;font-size:28px;color:var(--white);margin-bottom:6px;}
+.cf-sub{font-size:13px;color:rgba(255,255,255,.35);margin-bottom:28px;}
+.cf-grp{margin-bottom:13px;}
+.cf-lbl{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);display:block;margin-bottom:7px;}
+.cf-in{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--bd);color:var(--white);padding:13px 16px;font-family:'DM Sans',sans-serif;font-size:14px;outline:none;transition:border-color .2s;border-radius:6px;}
+.cf-in:focus{border-color:var(--orange);background:rgba(255,255,255,.07);}
+.cf-in::placeholder{color:rgba(255,255,255,.2);}
+.cf-row{display:grid;grid-template-columns:1fr 1fr;gap:13px;}
+.cf-submit{width:100%;background:var(--orange);border:none;color:#fff;padding:15px;font-size:14px;font-weight:800;font-family:'DM Sans',sans-serif;cursor:pointer;letter-spacing:.06em;transition:all .25s;margin-top:6px;border-radius:6px;box-shadow:0 4px 20px rgba(249,115,22,.3);}
+.cf-submit:hover{background:var(--orange-lt);transform:translateY(-2px);}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);padding:72px 64px 0;border-top:1px solid var(--bd);}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:52px;margin-bottom:52px;}
+.fn{font-family:'Instrument Serif',serif;font-size:26px;color:var(--white);margin-bottom:12px;}
+.fn em{color:var(--orange);font-style:italic;}
+.fd{font-size:13px;color:rgba(255,255,255,.35);line-height:1.8;max-width:260px;margin-bottom:20px;}
+.fs{display:flex;gap:8px;}
+.fs a{width:34px;height:34px;border:1px solid var(--bd);border-radius:8px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.35);text-decoration:none;font-size:11px;transition:all .2s;}
+.fs a:hover{background:var(--orange);border-color:var(--orange);color:#fff;}
+.fct{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:18px;}
+.fcl a{display:block;font-size:13px;color:rgba(255,255,255,.42);text-decoration:none;margin-bottom:11px;transition:color .2s;}
+.fcl a:hover{color:var(--orange);}
+.fhi{display:flex;justify-content:space-between;font-size:13px;padding:8px 0;border-bottom:1px solid var(--bd);}
+.fhd{color:rgba(255,255,255,.38);}
+.fht{color:rgba(255,255,255,.75);font-weight:600;}
+.fht.cl{color:rgba(255,255,255,.18);}
+.footer-bottom{border-top:1px solid var(--bd);padding:20px 0;display:flex;justify-content:space-between;align-items:center;}
+.footer-copy{font-size:12px;color:rgba(255,255,255,.18);}
+.footer-links{display:flex;gap:20px;}
+.footer-links a{font-size:12px;color:rgba(255,255,255,.25);text-decoration:none;transition:color .2s;}
+.footer-links a:hover{color:var(--orange);}
+
+/* ── STICKY ── */
+.sticky{position:fixed;bottom:28px;right:28px;z-index:9999;background:var(--orange);color:#fff;padding:13px 24px;font-size:14px;font-weight:800;text-decoration:none;display:flex;align-items:center;gap:9px;font-family:'DM Sans',sans-serif;transition:all .25s;border-radius:6px;box-shadow:0 8px 32px rgba(249,115,22,.45);}
+.sticky:hover{background:var(--orange-lt);transform:translateY(-3px);}
+.sticky-rip{position:absolute;inset:0;border-radius:6px;background:var(--orange);animation:ripple 2.5s ease-out infinite;}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="tb-l">
+    <span>📍 14421 Auto Park Way Unit B, Houston TX</span>
+    <span>🕐 Mon–Fri 8:30 AM – 5:00 PM</span>
+  </div>
+  <div class="tb-r">
+    <div class="tb-phone">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round"><path d="M2 2H5L6.5 5.5L5 7C5.8 8.5 5.5 8.2 7 9.7L8.5 8.2L12 9.7V12.5C9.5 13.5 2 8.5 2 2Z"/></svg>
+      281-752-4844
+    </div>
+    <div class="tb-social"><a href="#">f</a><a href="#">𝕏</a><a href="#">in</a></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-mark">
+      <svg viewBox="0 0 22 22" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" width="22" height="22">
+        <path d="M3 14H19M5 14L7 9H15L17 14"/>
+        <circle cx="7.5" cy="16.5" r="1.5"/>
+        <circle cx="14.5" cy="16.5" r="1.5"/>
+        <path d="M9 9L10 6.5H12L13 9"/>
+      </svg>
+    </div>
+    <div>
+      <div class="nav-logo-name">Car Traders</div>
+      <div class="nav-logo-sub">Houston Auto Specialists</div>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="#" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#team">Team</a>
+    <a href="#gallery">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="#contact" class="nav-cta">
+    Get Quote
+    <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M2.5 6.5H10.5M6.5 2.5L10.5 6.5L6.5 10.5"/></svg>
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-bg-img"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="hero-glow"></div>
+  </div>
+  <div class="hero-accent-line"></div>
+
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-line"></div>
+      <span>Houston's Premier Auto Specialists</span>
+    </div>
+    <h1 class="hero-h1">Expertise<br>with <em>Precision.</em></h1>
+    <div class="hero-h1-ghost">Since 2018.</div>
+    <p class="hero-sub">Collision repair, mechanical service, and seamless insurance claim handling for Houston's most discerning drivers. Lifetime warranty on every repair.</p>
+    <div class="hero-btns">
+      <a href="#services" class="btn-orange">Our Services <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M2.5 6.5H10.5M6.5 2.5L10.5 6.5L6.5 10.5"/></svg></a>
+      <a href="#contact" class="btn-ghost-w">Get Free Estimate</a>
+    </div>
+    <div class="hero-pills">
+      <div class="pill"><div class="pill-dot"></div>Lifetime Warranty</div>
+      <div class="pill"><div class="pill-dot"></div>Free 20-Mile Tow</div>
+      <div class="pill"><div class="pill-dot"></div>$0 Deductible</div>
+      <div class="pill"><div class="pill-dot"></div>All Insurance</div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="est-label">Instant Cost Estimator</div>
+    <div class="est-title">Get Your Repair<br>Estimate Now</div>
+    <div class="est-sub">Fill in your details — we respond within the hour, no obligation.</div>
+    <div class="est-form">
+      <select class="est-in">
+        <option disabled selected>Select Service</option>
+        <option>Collision Repair</option>
+        <option>Mechanical Repair</option>
+        <option>Insurance Claim</option>
+        <option>Windshield / Glass</option>
+        <option>Tire Service</option>
+        <option>Full Diagnostic</option>
+      </select>
+      <div class="est-row">
+        <input type="text" class="est-in" placeholder="Vehicle Year">
+        <input type="text" class="est-in" placeholder="Make & Model">
+      </div>
+      <input type="text" class="est-in" placeholder="Your Full Name">
+      <input type="tel" class="est-in" placeholder="Phone Number">
+      <input type="email" class="est-in" placeholder="Email Address">
+      <button class="est-btn">
+        Get Cost Estimate
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M3 8H13M8 3L13 8L8 13"/></svg>
+      </button>
+      <div class="est-note">Free · No commitment · Reply within 1 hour</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="tbi">
+    <div class="tbi-icon"><svg viewBox="0 0 17 17" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" width="17" height="17"><path d="M8.5 2L14 4.5V9C14 12.5 11.5 15.5 8.5 16.5C5.5 15.5 3 12.5 3 9V4.5L8.5 2Z"/><path d="M6 8.5L8 10.5L12 7"/></svg></div>
+    <div><div class="tbi-title">Lifetime Warranty</div><div class="tbi-sub">Every repair covered</div></div>
+  </div>
+  <div class="tbi">
+    <div class="tbi-icon"><svg viewBox="0 0 17 17" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" width="17" height="17"><rect x="2" y="5" width="13" height="8" rx="2"/><path d="M5 5V4C5 3 6 2 8.5 2C11 2 12 3 12 4V5"/></svg></div>
+    <div><div class="tbi-title">Cover Deductible</div><div class="tbi-sub">You pay zero</div></div>
+  </div>
+  <div class="tbi">
+    <div class="tbi-icon"><svg viewBox="0 0 17 17" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" width="17" height="17"><path d="M2 9L6 5L8 9L10 7L14 9"/><circle cx="8" cy="13" r="2.5"/></svg></div>
+    <div><div class="tbi-title">Free 20-Mile Tow</div><div class="tbi-sub">After any accident</div></div>
+  </div>
+  <div class="tbi">
+    <div class="tbi-icon"><svg viewBox="0 0 17 17" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" width="17" height="17"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M5.5 8.5L7.5 10.5L11.5 6.5"/></svg></div>
+    <div><div class="tbi-title">All Insurance</div><div class="tbi-sub">Every carrier accepted</div></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec about-sec" id="about">
+  <div class="about-grid">
+    <div class="about-collage rev l">
+      <div class="col-main">
+        <div class="col-main-lbl">★ Insert main shop / mechanic photo here<br>Best: Wide garage shot or mechanic working</div>
+      </div>
+      <div class="col-badge">
+        <div class="cb-num">12</div>
+        <div class="cb-label">Years of<br>Experience</div>
+      </div>
+      <div class="col-sec">
+        <div class="col-sec-lbl">★ Close-up work photo</div>
+      </div>
+    </div>
+    <div class="rev r">
+      <div class="sk" style="color:var(--orange);">About Us</div>
+      <h2 class="sh dk">Top-Quality Craftsmanship<br>With <em>Hands-On Care.</em></h2>
+      <p class="sb dk">We come to your location and fix your vehicle whether near home, on the highway, or in office parking. At Car Traders Houston, every repair carries our lifetime guarantee.</p>
+      <div class="about-feats">
+        <div class="afi">
+          <div class="afi-n">01</div>
+          <div><div class="afi-title">24/7 Emergency Response</div><div class="afi-desc">Available round the clock for roadside emergencies across the Houston metro area.</div></div>
+        </div>
+        <div class="afi">
+          <div class="afi-n">02</div>
+          <div><div class="afi-title">Expert Certified Technicians</div><div class="afi-desc">Factory-trained specialists with deep expertise in luxury and domestic vehicles of all makes.</div></div>
+        </div>
+        <div class="afi">
+          <div class="afi-n">03</div>
+          <div><div class="afi-title">We Cover Your Deductible</div><div class="afi-desc">Choose Car Traders for your insurance claim and your out-of-pocket cost is genuinely zero.</div></div>
+        </div>
+      </div>
+      <a href="#contact" class="btn-orange" style="width:fit-content;">Schedule Free Estimate →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CAR CENTERPIECE -->
+<section class="car-sec">
+  <div class="car-grid">
+    <div class="car-stats-l rev l">
+      <div class="car-stat"><div class="csn">20<span style="font-size:18px;">mi</span></div><div class="csl">Free Tow Coverage</div></div>
+      <div class="car-stat"><div class="csn">$0</div><div class="csl">Your Deductible</div></div>
+      <div class="car-stat"><div class="csn">∞</div><div class="csl">Lifetime Warranty</div></div>
+    </div>
+    <div class="car-center rev sc">
+      <svg width="420" height="250" viewBox="0 0 420 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="210" cy="218" rx="180" ry="13" fill="rgba(0,0,0,.35)"/>
+        <path d="M48 160 Q62 112 100 90 L210 84 L320 90 Q358 112 372 160Z" fill="#0d1b3e"/>
+        <path d="M80 160 Q92 96 124 74 L210 68 L296 74 Q328 96 340 160Z" fill="#1a3a8a"/>
+        <path d="M108 74 Q132 36 210 28 Q288 36 312 74Z" fill="#162d70"/>
+        <path d="M58 160 Q74 132 106 122 L210 118 L314 122 Q346 132 362 160Z" fill="#2048b0"/>
+        <!-- windshield -->
+        <path d="M110 74 Q132 38 210 32 Q288 38 310 74 L294 118 L126 118Z" fill="rgba(100,180,255,0.14)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <path d="M86 118 Q90 80 110 74 L126 118Z" fill="rgba(100,180,255,0.1)"/>
+        <path d="M334 118 Q330 80 310 74 L294 118Z" fill="rgba(100,180,255,0.1)"/>
+        <!-- grille -->
+        <rect x="148" y="142" width="124" height="30" rx="6" fill="#05101f"/>
+        <rect x="155" y="147" width="50" height="18" rx="9" fill="#040d1a" stroke="#1a2a4a" stroke-width="1"/>
+        <rect x="215" y="147" width="50" height="18" rx="9" fill="#040d1a" stroke="#1a2a4a" stroke-width="1"/>
+        <line x1="155" y1="154" x2="205" y2="154" stroke="#0d1b3e" stroke-width="1.5"/>
+        <line x1="215" y1="154" x2="265" y2="154" stroke="#0d1b3e" stroke-width="1.5"/>
+        <!-- headlights -->
+        <path d="M54 128 Q44 138 42 155 L86 155 Q90 144 94 128Z" fill="#0d1b3e" stroke="#1a2a4a" stroke-width="1"/>
+        <path d="M57 130 Q49 140 48 153 L83 153 Q87 143 90 130Z" fill="rgba(255,200,80,0.08)"/>
+        <path d="M366 128 Q376 138 378 155 L334 155 Q330 144 326 128Z" fill="#0d1b3e" stroke="#1a2a4a" stroke-width="1"/>
+        <path d="M363 130 Q371 140 372 153 L337 153 Q333 143 330 130Z" fill="rgba(255,200,80,0.08)"/>
+        <!-- DRLs orange -->
+        <path d="M59 133 L88 133" stroke="rgba(249,115,22,0.7)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M361 133 L332 133" stroke="rgba(249,115,22,0.7)" stroke-width="2" stroke-linecap="round"/>
+        <!-- bumper -->
+        <path d="M42 170 Q60 186 82 192 L338 192 Q360 186 378 170 L360 165 Q340 178 210 180 Q80 178 60 165Z" fill="#162d70"/>
+        <!-- orange accent stripe -->
+        <path d="M58 164 Q134 170 210 170 Q286 170 362 164" stroke="#F97316" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".55"/>
+        <!-- wheels -->
+        <circle cx="100" cy="198" r="36" fill="#050e1f" stroke="#0d1b3e" stroke-width="2"/>
+        <circle cx="100" cy="198" r="26" fill="#080f20" stroke="#1a2a4a" stroke-width="1.5"/>
+        <circle cx="100" cy="198" r="14" fill="#0d1530" stroke="#243660" stroke-width="1"/>
+        <circle cx="100" cy="198" r="5" fill="#F97316"/>
+        <line x1="100" y1="172" x2="100" y2="185" stroke="#1e3060" stroke-width="3" stroke-linecap="round"/>
+        <line x1="100" y1="211" x2="100" y2="224" stroke="#1e3060" stroke-width="3" stroke-linecap="round"/>
+        <line x1="74" y1="198" x2="87" y2="198" stroke="#1e3060" stroke-width="3" stroke-linecap="round"/>
+        <line x1="113" y1="198" x2="126" y2="198" stroke="#1e3060" stroke-width="3" stroke-linecap="round"/>
+        <line x1="82" y1="180" x2="91" y2="189" stroke="#1e3060" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="109" y1="207" x2="118" y2="216" stroke="#1e3060" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="118" y1="180" x2="109" y2="189" stroke="#1e3060" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="91" y1="207" x2="82" y2="216" stroke="#1e3060" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="320" cy="198" r="36" fill="#050e1f" stroke="#0d1b3e" stroke-width="2"/>
+        <circle cx="320" cy="198" r="26" fill="#080f20" stroke="#1a2a4a" stroke-width="1.5"/>
+        <circle cx="320" cy="198" r="14" fill="#0d1530" stroke="#243660" stroke-width="1"/>
+        <circle cx="320" cy="198" r="5" fill="#F97316"/>
+        <line x1="320" y1="172" x2="320" y2="185" stroke="#1e3060" stroke-width="3" stroke-linecap="round"/>
+        <line x1="320" y1="211" x2="320" y2="224" stroke="#1e3060" stroke-width="3" stroke-linecap="round"/>
+        <line x1="294" y1="198" x2="307" y2="198" stroke="#1e3060" stroke-width="3" stroke-linecap="round"/>
+        <line x1="333" y1="198" x2="346" y2="198" stroke="#1e3060" stroke-width="3" stroke-linecap="round"/>
+        <line x1="302" y1="180" x2="311" y2="189" stroke="#1e3060" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="329" y1="207" x2="338" y2="216" stroke="#1e3060" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="338" y1="180" x2="329" y2="189" stroke="#1e3060" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="311" y1="207" x2="302" y2="216" stroke="#1e3060" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- shine -->
+        <path d="M152 86 Q192 64 278 76" stroke="rgba(255,255,255,0.07)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="car-stats-r rev r">
+      <div class="car-stat"><div class="csn">8+</div><div class="csl">Years In Houston</div></div>
+      <div class="car-stat"><div class="csn">All</div><div class="csl">Insurance Carriers</div></div>
+      <div class="car-stat"><div class="csn">5★</div><div class="csl">Google Rating</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES — SPLIT LAYOUT -->
+<div class="services-wrap" id="services">
+  <!-- LEFT sticky image panel -->
+  <div class="svc-img-panel">
+    <div class="svc-img-panel-bg"></div>
+    <div class="svc-panel-content" id="svc-panel-content">
+      <div class="svc-panel-num" id="svc-panel-num">01</div>
+      <div class="svc-panel-icon" id="svc-panel-icon">
+        <svg id="svc-panel-svg" viewBox="0 0 44 44" fill="none" stroke="#F97316" stroke-width="1.4" stroke-linecap="round" width="44" height="44">
+          <path d="M6 32H38M10 32L14 22H30L34 32"/>
+          <circle cx="15" cy="36" r="4"/>
+          <circle cx="29" cy="36" r="4"/>
+          <path d="M17 22L19 16H25L27 22"/>
+        </svg>
+      </div>
+      <div class="svc-panel-title" id="svc-panel-title">Collision <em>Repair</em></div>
+      <div class="svc-panel-desc" id="svc-panel-desc">Full structural and body restoration to OEM manufacturer standards. All makes including BMW, Mercedes, Porsche, Tesla and Range Rover.</div>
+    </div>
+  </div>
+
+  <!-- RIGHT service list -->
+  <div class="svc-list-panel">
+    <div class="svc-list-header">
+      <div class="sk">Our Services</div>
+      <h2 class="sh" style="margin-bottom:6px;">What We <em>Do.</em></h2>
+      <p class="sb">Click any service to see the details — or call us anytime on 281-752-4844.</p>
+    </div>
+    <div class="svc-items">
+
+      <div class="svc-item active" data-num="01" data-title="Collision Repair" data-desc="Full structural and body restoration to OEM manufacturer standards. All makes including BMW, Mercedes, Porsche, Tesla and Range Rover." data-svg='<path d="M6 32H38M10 32L14 22H30L34 32"/><circle cx="15" cy="36" r="4"/><circle cx="29" cy="36" r="4"/><path d="M17 22L19 16H25L27 22"/>'>
+        <div class="svc-item-num">01</div>
+        <div class="svc-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round" width="22" height="22"><path d="M4 16H20M6 16L8 11H16L18 16"/><circle cx="8" cy="18.5" r="1.5"/><circle cx="16" cy="18.5" r="1.5"/><path d="M10 11L11 8.5H13L14 11"/></svg></div>
+        <div class="svc-item-body">
+          <div class="svc-item-title">Collision Repair</div>
+          <div class="svc-item-desc">Full structural and body restoration to OEM manufacturer standards for all vehicle makes.</div>
+        </div>
+        <div class="svc-arrow"><svg viewBox="0 0 15 15" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.8" stroke-linecap="round" width="15" height="15"><path d="M2.5 7.5H12.5M8.5 3.5L12.5 7.5L8.5 11.5"/></svg></div>
+      </div>
+
+      <div class="svc-item" data-num="02" data-title="Mechanical Service" data-desc="Comprehensive engine diagnostics, brake systems, suspension repair and full preventive maintenance for all vehicle types and brands." data-svg='<circle cx="22" cy="22" r="16"/><circle cx="22" cy="22" r="6"/><path d="M22 6V10M22 34V38M6 22H10M34 22H38"/>'>
+        <div class="svc-item-num">02</div>
+        <div class="svc-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round" width="22" height="22"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3V6M12 18V21M3 12H6M18 12H21"/></svg></div>
+        <div class="svc-item-body">
+          <div class="svc-item-title">Mechanical Service</div>
+          <div class="svc-item-desc">Engine diagnostics, brakes, suspension and full preventive maintenance for every vehicle.</div>
+        </div>
+        <div class="svc-arrow"><svg viewBox="0 0 15 15" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.8" stroke-linecap="round" width="15" height="15"><path d="M2.5 7.5H12.5M8.5 3.5L12.5 7.5L8.5 11.5"/></svg></div>
+      </div>
+
+      <div class="svc-item" data-num="03" data-title="Insurance Claims" data-desc="We manage every step — filing, adjuster communication, and final settlement. We cover your deductible so your out-of-pocket cost is genuinely zero." data-svg='<path d="M22 4L36 10V18C36 28 29.5 36 22 40C14.5 36 8 28 8 18V10L22 4Z"/><path d="M15 20L20 25L29 16"/>'>
+        <div class="svc-item-num">03</div>
+        <div class="svc-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round" width="22" height="22"><path d="M12 3L20 6.5V11.5C20 16 17 19.5 12 21.5C7 19.5 4 16 4 11.5V6.5L12 3Z"/><path d="M9 12L11 14L15 10"/></svg></div>
+        <div class="svc-item-body">
+          <div class="svc-item-title">Insurance Claims</div>
+          <div class="svc-item-desc">We manage every step — filing, adjuster communication, and settlement. Your deductible covered.</div>
+        </div>
+        <div class="svc-arrow"><svg viewBox="0 0 15 15" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.8" stroke-linecap="round" width="15" height="15"><path d="M2.5 7.5H12.5M8.5 3.5L12.5 7.5L8.5 11.5"/></svg></div>
+      </div>
+
+      <div class="svc-item" data-num="04" data-title="Windshield & Glass" data-desc="OEM glass replacement and chip repair for all vehicles. Direct billing to your insurance carrier — zero paperwork, zero hassle for you." data-svg='<rect x="6" y="10" width="32" height="22" rx="4"/><path d="M6 18H38M14 10V8M30 10V8"/>'>
+        <div class="svc-item-num">04</div>
+        <div class="svc-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round" width="22" height="22"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M3 11H21M7 7V5M17 7V5"/></svg></div>
+        <div class="svc-item-body">
+          <div class="svc-item-title">Windshield & Glass</div>
+          <div class="svc-item-desc">OEM glass for all vehicles. Direct billing to your insurer — zero paperwork for you.</div>
+        </div>
+        <div class="svc-arrow"><svg viewBox="0 0 15 15" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.8" stroke-linecap="round" width="15" height="15"><path d="M2.5 7.5H12.5M8.5 3.5L12.5 7.5L8.5 11.5"/></svg></div>
+      </div>
+
+      <div class="svc-item" data-num="05" data-title="Free Emergency Tow" data-desc="Complimentary towing within 20 miles of our Houston facility after any accident — available 6 days a week, no call-out fee, no hidden charges." data-svg='<path d="M6 34L10 18H34L38 34"/><circle cx="13" cy="38" r="4"/><circle cx="31" cy="38" r="4"/><path d="M18 18L20 12H26L28 18"/>'>
+        <div class="svc-item-num">05</div>
+        <div class="svc-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round" width="22" height="22"><path d="M3 18L6 9H18L21 18"/><circle cx="7" cy="20" r="2"/><circle cx="17" cy="20" r="2"/><path d="M9 9L10 6H14L15 9"/></svg></div>
+        <div class="svc-item-body">
+          <div class="svc-item-title">Free Emergency Tow</div>
+          <div class="svc-item-desc">Complimentary towing within 20 miles after any accident — no call-out fee.</div>
+        </div>
+        <div class="svc-arrow"><svg viewBox="0 0 15 15" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.8" stroke-linecap="round" width="15" height="15"><path d="M2.5 7.5H12.5M8.5 3.5L12.5 7.5L8.5 11.5"/></svg></div>
+      </div>
+
+      <div class="svc-item" data-num="06" data-title="Tire Services" data-desc="Premium tire fitting, rotation, balancing and wheel alignment. Michelin, Continental, Pirelli and all major brands stocked at our Houston facility." data-svg='<circle cx="22" cy="26" r="14"/><circle cx="22" cy="26" r="6"/><path d="M22 12V16M22 36V40M8 26H12M32 26H36"/>'>
+        <div class="svc-item-num">06</div>
+        <div class="svc-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round" width="22" height="22"><circle cx="12" cy="14" r="7"/><circle cx="12" cy="14" r="3"/><path d="M12 7V4M9 8L7 6M15 8L17 6"/></svg></div>
+        <div class="svc-item-body">
+          <div class="svc-item-title">Tire Services</div>
+          <div class="svc-item-desc">Premium fitting, rotation, balancing and alignment. All major brands stocked in Houston.</div>
+        </div>
+        <div class="svc-arrow"><svg viewBox="0 0 15 15" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.8" stroke-linecap="round" width="15" height="15"><path d="M2.5 7.5H12.5M8.5 3.5L12.5 7.5L8.5 11.5"/></svg></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="mq-track">
+    <div class="mq-inner">
+      <div class="mq-item">BMW<div class="mq-dot"></div></div>
+      <div class="mq-item">Mercedes-Benz<div class="mq-dot"></div></div>
+      <div class="mq-item">Porsche<div class="mq-dot"></div></div>
+      <div class="mq-item">Tesla<div class="mq-dot"></div></div>
+      <div class="mq-item">Range Rover<div class="mq-dot"></div></div>
+      <div class="mq-item">Audi<div class="mq-dot"></div></div>
+      <div class="mq-item">Lexus<div class="mq-dot"></div></div>
+      <div class="mq-item">Infiniti<div class="mq-dot"></div></div>
+      <div class="mq-item">Cadillac<div class="mq-dot"></div></div>
+      <div class="mq-item">BMW<div class="mq-dot"></div></div>
+      <div class="mq-item">Mercedes-Benz<div class="mq-dot"></div></div>
+      <div class="mq-item">Porsche<div class="mq-dot"></div></div>
+      <div class="mq-item">Tesla<div class="mq-dot"></div></div>
+      <div class="mq-item">Range Rover<div class="mq-dot"></div></div>
+      <div class="mq-item">Audi<div class="mq-dot"></div></div>
+      <div class="mq-item">Lexus<div class="mq-dot"></div></div>
+      <div class="mq-item">Infiniti<div class="mq-dot"></div></div>
+      <div class="mq-item">Cadillac<div class="mq-dot"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<section class="sec process-sec">
+  <div style="text-align:center;max-width:520px;margin:0 auto;">
+    <div class="sk" style="justify-content:center;">How It Works</div>
+    <h2 class="sh dk" style="text-align:center;">Get Amazing Car Service<br>In <em>4 Simple Steps.</em></h2>
+  </div>
+  <div class="process-grid">
+    <div class="pc rev sc"><div class="pc-num-bg">01</div><div class="pc-step">Step 01</div><div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" width="24" height="24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9H21M8 4V2M16 4V2"/></svg></div><div class="pc-title">Schedule Estimate</div><div class="pc-desc">Call, WhatsApp, or fill the form. We confirm within the hour and get you booked fast.</div></div>
+    <div class="pc rev sc"><div class="pc-num-bg">02</div><div class="pc-step">Step 02</div><div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" width="24" height="24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3V7M12 17V21M3 12H7M17 12H21"/></svg></div><div class="pc-title">Free Diagnosis</div><div class="pc-desc">Certified technicians inspect your vehicle and provide a transparent, detailed quote.</div></div>
+    <div class="pc rev sc"><div class="pc-num-bg">03</div><div class="pc-step">Step 03</div><div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" width="24" height="24"><path d="M14 3H6C5 3 4 4 4 5V19C4 20 5 21 6 21H18C19 21 20 20 20 19V9L14 3Z"/><path d="M14 3V9H20"/><path d="M9 13H15M9 17H12"/></svg></div><div class="pc-title">Insurance Handled</div><div class="pc-desc">We manage all claims, cover your deductible, and handle every form on your behalf.</div></div>
+    <div class="pc rev sc"><div class="pc-num-bg">04</div><div class="pc-step">Step 04</div><div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" width="24" height="24"><path d="M4 12H20M14 6L20 12L14 18"/></svg></div><div class="pc-title">Drive Away</div><div class="pc-desc">Your vehicle returned fully restored, cleaned, and backed by our lifetime warranty.</div></div>
+  </div>
+</section>
+
+<!-- TEAM SECTION — NEW -->
+<section class="sec team-sec" id="team">
+  <div class="team-header rev">
+    <div>
+      <div class="sk">Our People</div>
+      <h2 class="sh">Meet Our <em>Mechanics.</em></h2>
+    </div>
+    <a href="#contact" class="btn-ghost-w">Book a Specialist →</a>
+  </div>
+  <div class="team-grid">
+
+    <div class="team-card rev sc">
+      <div class="team-card-img">
+        <div class="team-img-placeholder">
+          <svg viewBox="0 0 60 60" fill="none" stroke="white" stroke-width="1" stroke-linecap="round" width="60" height="60"><circle cx="30" cy="22" r="12"/><path d="M8 52C8 40 52 40 52 52"/></svg>
+          <div class="team-img-placeholder-lbl">★ Insert mechanic<br>headshot photo here</div>
+        </div>
+        <div class="team-card-overlay"></div>
+      </div>
+      <div class="team-card-info">
+        <div class="team-card-role">// Lead Technician</div>
+        <div class="team-card-name">James Holloway</div>
+        <div class="team-card-spec">Collision & Structural Repair</div>
+        <div class="team-card-social"><div class="tcs-icon">in</div><div class="tcs-icon">𝕏</div></div>
+      </div>
+    </div>
+
+    <div class="team-card featured rev sc">
+      <div class="team-card-img">
+        <div class="team-img-placeholder">
+          <svg viewBox="0 0 60 60" fill="none" stroke="white" stroke-width="1" stroke-linecap="round" width="60" height="60"><circle cx="30" cy="22" r="12"/><path d="M8 52C8 40 52 40 52 52"/></svg>
+          <div class="team-img-placeholder-lbl">★ Insert head mechanic<br>photo here (featured)</div>
+        </div>
+        <div class="team-card-overlay"></div>
+      </div>
+      <div class="team-card-info">
+        <div class="team-card-role">// Head Mechanic</div>
+        <div class="team-card-name">Marcus Williams</div>
+        <div class="team-card-spec">Engine & Mechanical Specialist</div>
+        <div class="team-card-social"><div class="tcs-icon">in</div><div class="tcs-icon">𝕏</div></div>
+      </div>
+    </div>
+
+    <div class="team-card rev sc">
+      <div class="team-card-img">
+        <div class="team-img-placeholder">
+          <svg viewBox="0 0 60 60" fill="none" stroke="white" stroke-width="1" stroke-linecap="round" width="60" height="60"><circle cx="30" cy="22" r="12"/><path d="M8 52C8 40 52 40 52 52"/></svg>
+          <div class="team-img-placeholder-lbl">★ Insert mechanic<br>headshot photo here</div>
+        </div>
+        <div class="team-card-overlay"></div>
+      </div>
+      <div class="team-card-info">
+        <div class="team-card-role">// Claims Specialist</div>
+        <div class="team-card-name">Diana Torres</div>
+        <div class="team-card-spec">Insurance Claims & Customer Care</div>
+        <div class="team-card-social"><div class="tcs-icon">in</div><div class="tcs-icon">𝕏</div></div>
+      </div>
+    </div>
+
+    <div class="team-card rev sc">
+      <div class="team-card-img">
+        <div class="team-img-placeholder">
+          <svg viewBox="0 0 60 60" fill="none" stroke="white" stroke-width="1" stroke-linecap="round" width="60" height="60"><circle cx="30" cy="22" r="12"/><path d="M8 52C8 40 52 40 52 52"/></svg>
+          <div class="team-img-placeholder-lbl">★ Insert mechanic<br>headshot photo here</div>
+        </div>
+        <div class="team-card-overlay"></div>
+      </div>
+      <div class="team-card-info">
+        <div class="team-card-role">// Diagnostics Tech</div>
+        <div class="team-card-name">Andre Johnson</div>
+        <div class="team-card-spec">Electronic Diagnostics & Tires</div>
+        <div class="team-card-social"><div class="tcs-icon">in</div><div class="tcs-icon">𝕏</div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec gallery-sec" id="gallery" style="padding-bottom:0;">
+  <div class="gallery-header rev">
+    <div>
+      <div class="sk">Our Portfolio</div>
+      <h2 class="sh">Our <em>Work.</em></h2>
+    </div>
+    <a href="#contact" class="btn-ghost-w">View All Work →</a>
+  </div>
+  <div class="gallery-grid">
+    <div class="gi tall rev l"><div class="gi-bg"></div><div class="gi-icon"><svg viewBox="0 0 80 80" fill="none" stroke="white" stroke-width="0.8" stroke-linecap="round"><path d="M10 60H70M18 60L26 38H54L62 60"/><circle cx="28" cy="66" r="7"/><circle cx="52" cy="66" r="7"/></svg></div><div class="gi-inner"></div><div class="gi-overlay"></div><div class="gi-ph">★ Tall collision repair<br>before/after photo</div><div class="gi-label"><div class="gi-cat">Collision Repair</div><div class="gi-title">BMW 5 Series<br>Full Restoration</div></div></div>
+    <div class="gi rev sc"><div class="gi-bg" style="background:linear-gradient(135deg,#0d1b3e,#1a2d60);"></div><div class="gi-icon"><svg viewBox="0 0 80 80" fill="none" stroke="white" stroke-width="0.8" stroke-linecap="round"><circle cx="40" cy="40" r="24"/><circle cx="40" cy="40" r="10"/><path d="M40 16V24M40 56V64M16 40H24M56 40H64"/></svg></div><div class="gi-inner"></div><div class="gi-overlay"></div><div class="gi-ph">★ Engine work<br>close-up photo</div><div class="gi-label"><div class="gi-cat">Mechanical</div><div class="gi-title">Engine Rebuild</div></div></div>
+    <div class="gi rev sc"><div class="gi-bg" style="background:linear-gradient(135deg,#111d40,#162450);"></div><div class="gi-icon"><svg viewBox="0 0 80 80" fill="none" stroke="white" stroke-width="0.8" stroke-linecap="round"><path d="M15 52H65M25 52L30 32H50L55 52"/><circle cx="30" cy="58" r="6"/><circle cx="50" cy="58" r="6"/></svg></div><div class="gi-inner"></div><div class="gi-overlay"></div><div class="gi-ph">★ Paint booth<br>spray painting photo</div><div class="gi-label"><div class="gi-cat">Paint & Body</div><div class="gi-title">Mercedes GLE<br>Full Repaint</div></div></div>
+    <div class="gi rev sc"><div class="gi-bg" style="background:linear-gradient(135deg,#0e1f44,#142860);"></div><div class="gi-icon"><svg viewBox="0 0 80 80" fill="none" stroke="white" stroke-width="0.8" stroke-linecap="round"><path d="M10 52H70M22 52L28 34H52L58 52"/><circle cx="28" cy="58" r="6"/><circle cx="52" cy="58" r="6"/></svg></div><div class="gi-inner"></div><div class="gi-overlay"></div><div class="gi-ph">★ Car on lift<br>suspension work photo</div><div class="gi-label"><div class="gi-cat">Suspension</div><div class="gi-title">Range Rover Sport</div></div></div>
+    <div class="gi tall rev r"><div class="gi-bg" style="background:linear-gradient(135deg,#0a1530,#0e1a40);"></div><div class="gi-icon"><svg viewBox="0 0 80 80" fill="none" stroke="white" stroke-width="0.8" stroke-linecap="round"><path d="M40 8L60 16V30C60 46 51 58 40 62C29 58 20 46 20 30V16L40 8Z"/><path d="M31 34L38 41L51 28"/></svg></div><div class="gi-inner"></div><div class="gi-overlay"></div><div class="gi-ph">★ Happy client<br>receiving keys photo</div><div class="gi-label"><div class="gi-cat">Insurance Claim</div><div class="gi-title">Tesla Model 3<br>Full Claim Handled</div></div></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec testi-sec">
+  <div style="text-align:center;max-width:480px;margin:0 auto;">
+    <div class="sk" style="justify-content:center;">Client Reviews</div>
+    <h2 class="sh" style="text-align:center;">What Houston<br><em>Drivers Say.</em></h2>
+  </div>
+  <div class="testi-grid">
+    <div class="tc rev l"><div class="tq-char">"</div><div class="t-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p class="t-text">"They covered my deductible and handled every call with State Farm. My BMW came back in better condition than before the accident. Absolutely exceptional service."</p><div class="t-rule"></div><div class="t-name">Marcus T.</div><div class="t-vehicle">BMW 5 Series · Collision Repair</div></div>
+    <div class="tc feat rev sc"><div class="tq-char">"</div><div class="t-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p class="t-text">"The free tow after my accident on I-45 was a lifesaver. From pickup to final delivery — completely seamless. My Range Rover looks factory fresh."</p><div class="t-rule"></div><div class="t-name">Sandra R.</div><div class="t-vehicle">Range Rover Sport · Full Repair</div></div>
+    <div class="tc rev r"><div class="tq-char">"</div><div class="t-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p class="t-text">"Second vehicle I've brought here. The workmanship is consistently exceptional and the lifetime warranty gives me genuine peace of mind. 10 out of 10."</p><div class="t-rule"></div><div class="t-name">David K.</div><div class="t-vehicle">Mercedes GLE · Mechanical & Body</div></div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-sec">
+  <div class="cta-deco"></div><div class="cta-deco2"></div>
+  <div class="cta-text rev l">
+    <div class="sk">Get Started</div>
+    <h2 class="sh">Ready to Get Your Vehicle<br><em>Back to Perfect?</em></h2>
+    <p class="sb">Free estimate · Free 20-mile tow · $0 deductible · Lifetime warranty.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:36px;">
+      <a href="#contact" class="btn-orange">Schedule Free Estimate →</a>
+      <a href="tel:2817524844" class="btn-ghost-w">📞 281-752-4844</a>
+    </div>
+  </div>
+  <div class="cta-visual rev r">
+    <div class="cta-card"><div class="cca-top"><div class="cca-icon"><svg viewBox="0 0 18 18" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" width="18" height="18"><path d="M9 2L14.5 4.5V9C14.5 12.5 12 15.5 9 17C6 15.5 3.5 12.5 3.5 9V4.5L9 2Z"/><path d="M6.5 9L8.5 11L12 7.5"/></svg></div><div class="cca-title">The Car Traders Promise</div></div><div class="cca-desc">Every client gets our full commitment — from free tow to final delivery, backed permanently by our lifetime warranty. When you drive away, you're covered forever.</div></div>
+    <div class="cta-card"><div class="cca-top"><div class="cca-icon"><svg viewBox="0 0 18 18" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" width="18" height="18"><rect x="2" y="5" width="14" height="9" rx="2"/><path d="M5 5V4C5 3 6.5 2 9 2C11.5 2 13 3 13 4V5"/></svg></div><div class="cca-title">We Handle Your Insurance</div></div><div class="cca-desc">We manage every step of your insurance claim. We cover your deductible so your out-of-pocket cost is genuinely zero.</div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact-sec" id="contact">
+  <div class="contact-grid">
+    <div class="rev l">
+      <div class="sk" style="color:var(--orange);">Contact Us</div>
+      <h2 class="sh dk">Schedule Your<br><em>Free Estimate.</em></h2>
+      <p class="sb dk" style="margin-bottom:32px;">No obligation, no pressure. An honest assessment from Houston's most trusted auto specialists — response within the hour.</p>
+      <div class="cdi"><div class="cdi-icon"><svg viewBox="0 0 19 19" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" width="19" height="19"><path d="M9.5 2C7 2 5 4 5 6.5C5 10.5 9.5 16 9.5 16S14 10.5 14 6.5C14 4 12 2 9.5 2Z"/><circle cx="9.5" cy="6.5" r="2"/></svg></div><div><div class="cdi-lbl">Location</div><div class="cdi-val">14421 Auto Park Way Unit B, Houston TX 77014</div></div></div>
+      <div class="cdi"><div class="cdi-icon"><svg viewBox="0 0 19 19" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" width="19" height="19"><path d="M3 3H7L9 7.5L7 9C8 11 8 11.2 10 13L12 11L16 13.5V17C13 18 3 12 3 3Z"/></svg></div><div><div class="cdi-lbl">Phone & WhatsApp</div><div class="cdi-val">281-752-4844</div></div></div>
+      <div class="cdi"><div class="cdi-icon"><svg viewBox="0 0 19 19" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" width="19" height="19"><circle cx="9.5" cy="9.5" r="7"/><path d="M9.5 6V10L12 11.5"/></svg></div><div><div class="cdi-lbl">Hours</div><div class="cdi-val">Mon–Fri: 8:30 AM – 5:00 PM</div></div></div>
+    </div>
+    <div class="cf-card rev r">
+      <div class="cf-title">Request Free Estimate</div>
+      <div class="cf-sub">We'll respond within the hour with a detailed cost range.</div>
+      <div class="cf-row">
+        <div class="cf-grp"><label class="cf-lbl">Your Name</label><input type="text" class="cf-in" placeholder="Full name"></div>
+        <div class="cf-grp"><label class="cf-lbl">Phone</label><input type="tel" class="cf-in" placeholder="(713) 000-0000"></div>
+      </div>
+      <div class="cf-grp"><label class="cf-lbl">Vehicle</label><input type="text" class="cf-in" placeholder="Year, Make, Model"></div>
+      <div class="cf-grp"><label class="cf-lbl">Service Needed</label><select class="cf-in" style="appearance:none;cursor:pointer;"><option disabled selected>Select a service</option><option>Collision Repair</option><option>Mechanical Repair</option><option>Insurance Claim</option><option>Windshield / Glass</option><option>Tire Service</option><option>Other</option></select></div>
+      <div class="cf-grp"><label class="cf-lbl">Notes</label><textarea class="cf-in" rows="3" placeholder="Describe the issue..." style="resize:none;"></textarea></div>
+      <button class="cf-submit">Get My Free Estimate →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="fn">Car <em>Traders</em></div>
+      <div class="fd">Houston's trusted full-service collision and mechanical repair specialists. Lifetime warranty. All insurance accepted.</div>
+      <div class="fs"><a href="#">f</a><a href="#">𝕏</a><a href="#">in</a><a href="#">▶</a></div>
+    </div>
+    <div class="fcl"><div class="fct">Services</div><a href="#">Collision Repair</a><a href="#">Mechanical Repair</a><a href="#">Insurance Claims</a><a href="#">Windshield & Glass</a><a href="#">Tire Services</a><a href="#">Emergency Tow</a></div>
+    <div class="fcl"><div class="fct">Company</div><a href="#">About Us</a><a href="#">Our Team</a><a href="#">Portfolio</a><a href="#">Testimonials</a><a href="#">Blog</a><a href="#">Contact</a></div>
+    <div><div class="fct">Working Hours</div>
+      <div class="fhi"><span class="fhd">Monday</span><span class="fht">8:30 – 5:00</span></div>
+      <div class="fhi"><span class="fhd">Tuesday</span><span class="fht">8:30 – 5:00</span></div>
+      <div class="fhi"><span class="fhd">Wednesday</span><span class="fht">8:30 – 5:00</span></div>
+      <div class="fhi"><span class="fhd">Thursday</span><span class="fht">8:30 – 5:00</span></div>
+      <div class="fhi"><span class="fhd">Friday</span><span class="fht">8:30 – 5:00</span></div>
+      <div class="fhi"><span class="fhd">Saturday</span><span class="fht">By Appointment</span></div>
+      <div class="fhi"><span class="fhd">Sunday</span><span class="fht cl">Closed</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 Car Traders Houston. All Rights Reserved.</div>
+    <div class="footer-links"><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Sitemap</a></div>
+  </div>
+</footer>
+
+<!-- STICKY -->
+<a href="tel:2817524844" class="sticky">
+  <div class="sticky-rip"></div>
+  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round"><path d="M2 2H5L6.5 5.5L5 7C5.8 8.5 5.5 8.2 7 9.7L8.5 8.2L12 9.7V12.5C9.5 13.5 2 8.5 2 2Z"/></svg>
+  Call Now — Free Estimate
+</a>
+
+<script>
+// ── SCROLL REVEAL ──
+const items = document.querySelectorAll('.rev');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const parent = e.target.closest('.testi-grid,.process-grid,.gallery-grid,.team-grid,.trust-bar,.about-feats,.svc-items');
+    const idx = parent ? Array.from(parent.children).indexOf(e.target) : 0;
+    setTimeout(() => e.target.classList.add('vis'), idx * 100);
+  });
+}, { threshold: 0.08 });
+items.forEach(i => io.observe(i));
+
+// ── SERVICES SPLIT — interactive panel ──
+const svcData = {
+  "01": {
+    title: "Collision <em>Repair</em>",
+    desc: "Full structural and body restoration to OEM manufacturer standards. All makes including BMW, Mercedes, Porsche, Tesla and Range Rover.",
+    svg: `<path d="M6 32H38M10 32L14 22H30L34 32"/><circle cx="15" cy="36" r="4"/><circle cx="29" cy="36" r="4"/><path d="M17 22L19 16H25L27 22"/>`
+  },
+  "02": {
+    title: "Mechanical <em>Service</em>",
+    desc: "Comprehensive engine diagnostics, brake systems, suspension repair and full preventive maintenance for all vehicle types and brands.",
+    svg: `<circle cx="22" cy="22" r="16"/><circle cx="22" cy="22" r="6"/><path d="M22 6V10M22 34V38M6 22H10M34 22H38"/>`
+  },
+  "03": {
+    title: "Insurance <em>Claims</em>",
+    desc: "We manage every step — filing, adjuster communication, and final settlement. We cover your deductible so your out-of-pocket cost is zero.",
+    svg: `<path d="M22 4L36 10V18C36 28 29.5 36 22 40C14.5 36 8 28 8 18V10L22 4Z"/><path d="M15 20L20 25L29 16"/>`
+  },
+  "04": {
+    title: "Windshield <em>&amp; Glass</em>",
+    desc: "OEM glass replacement and chip repair for all vehicles. Direct billing to your insurance carrier — zero paperwork, zero hassle for you.",
+    svg: `<rect x="6" y="10" width="32" height="22" rx="4"/><path d="M6 18H38M14 10V8M30 10V8"/>`
+  },
+  "05": {
+    title: "Free Emergency <em>Tow</em>",
+    desc: "Complimentary towing within 20 miles of our Houston facility after any accident — available 6 days a week, no call-out fee, no hidden charges.",
+    svg: `<path d="M6 34L10 18H34L38 34"/><circle cx="13" cy="38" r="4"/><circle cx="31" cy="38" r="4"/><path d="M18 18L20 12H26L28 18"/>`
+  },
+  "06": {
+    title: "Tire <em>Services</em>",
+    desc: "Premium tire fitting, rotation, balancing and wheel alignment. Michelin, Continental, Pirelli and all major brands stocked at our Houston facility.",
+    svg: `<circle cx="22" cy="26" r="14"/><circle cx="22" cy="26" r="6"/><path d="M22 12V16M22 36V40M8 26H12M32 26H36"/>`
+  }
+};
+
+const panelNum = document.getElementById('svc-panel-num');
+const panelTitle = document.getElementById('svc-panel-title');
+const panelDesc = document.getElementById('svc-panel-desc');
+const panelSvg = document.getElementById('svc-panel-svg');
+const panelIcon = document.getElementById('svc-panel-icon');
+
+document.querySelectorAll('.svc-item').forEach(item => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.svc-item').forEach(i => i.classList.remove('active'));
+    item.classList.add('active');
+    const num = item.dataset.num;
+    const d = svcData[num];
+    if (!d) return;
+    // animate out
+    panelTitle.style.opacity = '0';
+    panelDesc.style.opacity = '0';
+    panelIcon.style.transform = 'scale(0.85)';
+    panelNum.style.opacity = '0';
+    setTimeout(() => {
+      panelNum.textContent = num;
+      panelTitle.innerHTML = d.title;
+      panelDesc.textContent = d.desc;
+      panelSvg.innerHTML = d.svg;
+      panelTitle.style.opacity = '1';
+      panelDesc.style.opacity = '1';
+      panelIcon.style.transform = 'scale(1)';
+      panelNum.style.opacity = '1';
+    }, 220);
+  });
+});
+
+// smooth panel transitions
+[panelTitle, panelDesc, panelIcon, panelNum].forEach(el => {
+  el.style.transition = 'opacity 0.25s ease, transform 0.25s ease';
+});
+
+// ── ACTIVE NAV ──
+const secs = document.querySelectorAll('section[id], div[id]');
+const links = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let cur = '';
+  secs.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
+  links.forEach(l => {
+    l.classList.remove('active');
+    if (l.getAttribute('href') === '#' + cur) l.classList.add('active');
+  });
+}, { passive: true });
+</script>
+</body>
+</html>
